@@ -1,0 +1,21 @@
+*.o
+*.so
+*.a
+build/
+face_detection_app
+face_detection.log
+*.dSYM/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Models (optional - uncomment if you don't want to track models)
+# models/*.onnx
+# models/*.tflite
+
